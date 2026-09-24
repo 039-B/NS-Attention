@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dataset/
+save/
+checkpoints/
+tensorboard/
+outputs/
+logs/
+*.pth
+*.pt
+*.ckpt
+nohup.out
+*Zone.Identifier
+.DS_Store

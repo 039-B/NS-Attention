@@ -1,0 +1,98 @@
+{
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "returncode": 0
+    },
+    {
+      "command": "python main.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python evaluate.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python analyze_feature_ns_eigenvalues.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python analyze_swin_feature_eigenvalues.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python benchmark_ns_inference.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/summarize_accuracy.py",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR10 --configuration standard --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR10 --configuration ns --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR10 --configuration ns_k2 --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR100 --configuration standard --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR100 --configuration ns --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone vit --dataset CIFAR100 --configuration ns_k2 --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone swin --dataset CIFAR10 --configuration standard --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone swin --dataset CIFAR10 --configuration ns --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone swin --dataset CIFAR100 --configuration standard --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    },
+    {
+      "command": "python scripts/run_training.py --backbone swin --dataset CIFAR100 --configuration ns --seeds 0 1 3 --dry-run",
+      "returncode": 0
+    }
+  ],
+  "imports": "all retained modules pass",
+  "checkpoint_paths": "run manifest, launchers, spectra and benchmark agree",
+  "excluded_swin_k2": "rejected as expected",
+  "models": [
+    "vit",
+    "vit_ns",
+    "vit_ns_k2",
+    "swin",
+    "swin_ns"
+  ],
+  "configurations": [
+    "standard",
+    "ns",
+    "ns_k2"
+  ],
+  "equivalence": "naming_equivalence.json verifies pre/post rename initialization, outputs and gradients across 10 model/dataset pairs",
+  "accuracy": "30 Final results and 10 summaries reconstructed; all CSV fields identical apart from intended name migration; line endings are not scientific values",
+  "no_training": true,
+  "no_git_operations": true,
+  "provenance": "source_equivalence.csv retains earlier checkpoint-validation results with renamed run labels",
+  "public_name_scan": "passed for publication files; existing .git metadata excluded and untouched",
+  "git_metadata": "present; no Git commands or metadata changes performed"
+}

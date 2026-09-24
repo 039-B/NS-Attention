@@ -1,0 +1,13 @@
+# Observed analysis/verification environment. Install the appropriate PyTorch
+# CUDA build separately for your platform before installing this file.
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.27
+einops==0.8.2
+numpy==2.0.2
+Pillow==11.3.0
+matplotlib==3.9.4
+tqdm==4.68.4
+colorama==0.4.6
+torchsummary==1.5.1
+tensorboard==2.21.0

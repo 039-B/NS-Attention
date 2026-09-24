@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "model": "vit",
+      "classes": 10,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "vit",
+      "classes": 100,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "vit_ns",
+      "classes": 10,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "vit_ns",
+      "classes": 100,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "vit_ns_k2",
+      "classes": 10,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "vit_ns_k2",
+      "classes": 100,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "swin",
+      "classes": 10,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "swin",
+      "classes": 100,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "swin_ns",
+      "classes": 10,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    },
+    {
+      "model": "swin_ns",
+      "classes": 100,
+      "initialization_state_exact": true,
+      "eval_output_exact": true,
+      "train_output_exact": true,
+      "input_gradient_exact": true,
+      "parameter_gradients_exact": true
+    }
+  ],
+  "numerical_result_cells_unchanged": true,
+  "scope": "Comparison with the pre-rename publication implementation using identical random seeds; no checkpoint or training required"
+}

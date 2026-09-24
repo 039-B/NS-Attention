@@ -1,0 +1,2950 @@
+{
+  "checkpoints": [
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar10_standard_seed0/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar10_ns_seed0/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar10_standard_seed1/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar10_ns_seed1/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar10_standard_seed3/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar10_ns_seed3/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar100_standard_seed0/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar100_ns_seed0/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar100_standard_seed1/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar100_ns_seed1/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "path": "checkpoints/swin_cifar100_standard_seed3/final_weights.pth"
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "path": "checkpoints/swin_cifar100_ns_seed3/final_weights.pth"
+    }
+  ],
+  "shapes": [
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR10",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 0,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 1,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "standard",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 1,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 1,
+      "block": 2,
+      "heads": 3,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 16,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        16,
+        16
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 1,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 2,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 3,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 4,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 5,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 2,
+      "block": 6,
+      "heads": 6,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 4,
+      "window_size": 4,
+      "shift_size": 2,
+      "shifted": true,
+      "spectrum_length": 32,
+      "input_resolution": [
+        8,
+        8
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 1,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 2,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 3,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "CIFAR100",
+      "seed": 3,
+      "condition": "ns_post",
+      "stage": 3,
+      "block": 4,
+      "heads": 12,
+      "tokens_per_window": 16,
+      "head_dimension": 32,
+      "windows_per_image": 1,
+      "window_size": 4,
+      "shift_size": 0,
+      "shifted": false,
+      "spectrum_length": 32,
+      "input_resolution": [
+        4,
+        4
+      ]
+    }
+  ],
+  "device": "cpu",
+  "forward_dtype": "float32",
+  "spectrum_dtype": "float64",
+  "eval": true,
+  "inference_mode": true,
+  "batch_size": 32,
+  "num_batches": 5,
+  "sample_indices": [
+    0,
+    159
+  ],
+  "shuffle": false,
+  "torch_version": "2.8.0+cu128",
+  "metric_implementation": "analyze_feature_ns_eigenvalues.spectrum_metrics, unchanged",
+  "hook": "block.attn.proj forward_pre_hook: Standard raw head output / Feature NS post norm restoration",
+  "aggregation": "per-matrix normalized first; average all windows, heads and samples within block; equal blocks within seed; equal seeds within dataset, as in ViT. Aggregate SD is sample SD across 3 seed means.",
+  "stage_aggregation": "equal blocks within stage per seed; equal seeds; spectra kept separate per stage",
+  "matrix_weighted_summary": "secondary sensitivity check pooling matrices; not the primary ViT block-equal protocol",
+  "directions": {
+    "seed": {
+      "CIFAR10": {
+        "total": 3,
+        "normalized_largest": 3,
+        "effective_rank": 3,
+        "normalized_std": 3,
+        "all_three": 3
+      },
+      "CIFAR100": {
+        "total": 3,
+        "normalized_largest": 3,
+        "effective_rank": 3,
+        "normalized_std": 3,
+        "all_three": 3
+      },
+      "all": {
+        "total": 6,
+        "normalized_largest": 6,
+        "effective_rank": 6,
+        "normalized_std": 6,
+        "all_three": 6
+      }
+    },
+    "seed_block": {
+      "CIFAR10": {
+        "total": 36,
+        "normalized_largest": 33,
+        "effective_rank": 33,
+        "normalized_std": 33,
+        "all_three": 33
+      },
+      "CIFAR100": {
+        "total": 36,
+        "normalized_largest": 36,
+        "effective_rank": 36,
+        "normalized_std": 35,
+        "all_three": 35
+      },
+      "all": {
+        "total": 72,
+        "normalized_largest": 69,
+        "effective_rank": 69,
+        "normalized_std": 68,
+        "all_three": 68
+      }
+    },
+    "seed_stage": {
+      "CIFAR10": {
+        "total": 9,
+        "normalized_largest": 9,
+        "effective_rank": 9,
+        "normalized_std": 9,
+        "all_three": 9
+      },
+      "CIFAR100": {
+        "total": 9,
+        "normalized_largest": 9,
+        "effective_rank": 9,
+        "normalized_std": 9,
+        "all_three": 9
+      },
+      "all": {
+        "total": 18,
+        "normalized_largest": 18,
+        "effective_rank": 18,
+        "normalized_std": 18,
+        "all_three": 18
+      }
+    },
+    "block": {
+      "CIFAR10": {
+        "total": 12,
+        "normalized_largest": 12,
+        "effective_rank": 12,
+        "normalized_std": 11,
+        "all_three": 11
+      },
+      "CIFAR100": {
+        "total": 12,
+        "normalized_largest": 12,
+        "effective_rank": 12,
+        "normalized_std": 12,
+        "all_three": 12
+      },
+      "all": {
+        "total": 24,
+        "normalized_largest": 24,
+        "effective_rank": 24,
+        "normalized_std": 23,
+        "all_three": 23
+      }
+    },
+    "stage": {
+      "CIFAR10": {
+        "total": 3,
+        "normalized_largest": 3,
+        "effective_rank": 3,
+        "normalized_std": 3,
+        "all_three": 3
+      },
+      "CIFAR100": {
+        "total": 3,
+        "normalized_largest": 3,
+        "effective_rank": 3,
+        "normalized_std": 3,
+        "all_three": 3
+      },
+      "all": {
+        "total": 6,
+        "normalized_largest": 6,
+        "effective_rank": 6,
+        "normalized_std": 6,
+        "all_three": 6
+      }
+    }
+  },
+  "instrumentation_all_exact": true
+}
