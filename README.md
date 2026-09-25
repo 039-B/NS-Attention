@@ -1,5 +1,7 @@
 # NS Attention
 
+**Paper:** [NS-ATTENTION: Newton–Schulz Transformations of Attention Outputs in Vision Transformers](https://arxiv.org/abs/2609.27735)
+
 ## Overview
 
 This project studies Muon-inspired Newton–Schulz (NS) transformations applied
