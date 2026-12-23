@@ -25,6 +25,18 @@
       "returncode": 0
     },
     {
+      "command": "python benchmark_cifar_speed.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python imagenet/train.py --help",
+      "returncode": 0
+    },
+    {
+      "command": "python imagenet/benchmark_speed.py --help",
+      "returncode": 0
+    },
+    {
       "command": "python scripts/run_training.py --help",
       "returncode": 0
     },
@@ -91,8 +103,10 @@
   "equivalence": "naming_equivalence.json verifies pre/post rename initialization, outputs and gradients across 10 model/dataset pairs",
   "accuracy": "30 Final results and 10 summaries reconstructed; all CSV fields identical apart from intended name migration; line endings are not scientific values",
   "no_training": true,
-  "no_git_operations": true,
+  "no_git_operations": false,
   "provenance": "source_equivalence.csv retains earlier checkpoint-validation results with renamed run labels",
   "public_name_scan": "passed for publication files; existing .git metadata excluded and untouched",
-  "git_metadata": "present; no Git commands or metadata changes performed"
+  "git_metadata": "present; the small-Gram/ImageNet update was committed on top of the initial release without rewriting history",
+  "small_gram_update": "swin_small_gram_equivalence.csv compares 32x32 and 16x16 Gram forms on the CIFAR-100 swin_ns checkpoints; CIFAR-10 not re-evaluated; naming/source equivalence files describe the 32x32 form",
+  "imagenet_model": "CPU FP32, shared random weights: outputs and gradients identical to the model files used for the JiT-B runs, Standard and NS; not retrained with the cleaned file"
 }

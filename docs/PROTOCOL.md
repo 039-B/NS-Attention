@@ -80,4 +80,21 @@ trained Standard/NS checkpoint families used for accuracy and spectra.
 contains the follow-up batch-size sweep; do not silently replace one experiment
 with another. Iteration SD and round-mean SD are separately named in the data.
 GPU telemetry/memory fields and raw round records remain in the JSON files.
-Training runtime is not included in this release scope.
+Both predate the small-Gram Swin update and use the 32x32 Gram for Swin.
+`small_gram_rtx4060_results.csv` repeats the batch-128 benchmark with the 16x16
+Gram (now the default). Absolute latencies differ between the two sessions on
+this laptop, so compare overheads within a file, not milliseconds across files.
+
+`cifar_speed_rtxpro5000.json` comes from `benchmark_cifar_speed.py` on one RTX PRO
+5000: same inference protocol, but a random input batch and shared random
+initialization, plus 100 timed training steps per round (forward, cross-entropy,
+backward, AdamW).
+
+## Swin Gram form
+
+The Swin accuracy, spectra and `source_equivalence.csv` records were produced with
+the 32x32 Gram. The 16x16 form is mathematically identical but not bit-identical.
+`verification/swin_small_gram_equivalence.csv` compares both on the CIFAR-100
+checkpoints: full test accuracy, prediction agreement, maximum absolute logit
+difference, and gradients of one batch. CIFAR-10 was not re-evaluated.
+Set `NSWindowAttention.ns_small_gram = False` to recover the original computation.

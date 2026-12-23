@@ -8,7 +8,8 @@ This project studies Muon-inspired Newton–Schulz (NS) transformations applied
 **directly to Transformer attention outputs**. NS acts after attention-weighted
 value aggregation and before head merging/output projection. The main method
 uses the **Feature view**: a feature-by-token matrix within each attention head,
-with **K=1** polynomial update. We evaluate ViT and Swin on CIFAR-10 and CIFAR-100.
+with **K=1** polynomial update. We evaluate ViT and Swin on CIFAR-10 and CIFAR-100,
+with an additional single-seed JiT-B experiment on ImageNet-1k.
 
 ## Key Findings
 
@@ -34,6 +35,9 @@ Save `r = ||M||_F` and normalize `Z = M / max(r, 1e-6)`. Each NS update is:
 A = Z @ Z.T
 Z = 3.4445 * Z + (-4.7750 * A + 2.0315 * A @ A) @ Z
 ```
+
+For matrices with more rows than columns (Swin), the same update is computed
+with the smaller Gram `Z.T @ Z`.
 
 Restore the saved norm with `Z / max(||Z||_F, 1e-6) * r`, then transpose back,
 merge heads and apply the output projection. Transposes and norms act on the
@@ -84,20 +88,41 @@ See [spectral results](results/spectra/) and [metric definitions](docs/PROTOCOL.
 
 ## Computational Cost
 
-Controlled batch-128 FP32 inference on one **RTX 4060 Laptop GPU**:
+Batch-128 FP32 inference on one **RTX 4060 Laptop GPU**:
 
 | Backbone | Standard | NS Attention | Latency increase |
 |---|---:|---:|---:|
-| ViT | 23.55 ms/batch | 33.20 ms/batch | ≈41% |
-| Swin | 23.81 ms/batch | 48.51 ms/batch | ≈104% |
+| ViT | 28.64 ms/batch | 40.41 ms/batch | ≈41% |
+| Swin | 29.16 ms/batch | 41.61 ms/batch | ≈43% |
 
-Recorded with PyTorch 2.8.0, CIFAR-100 inputs of 32×32, eval/inference mode, no
-`torch.compile`, GPU-resident inputs, 50 warm-ups, 200 timed iterations and
-three alternating-order rounds. CUDA events/synchronization measure forward
-only: no data loading, transfers or backward. Standard/NS share the same weights
-to isolate operator cost. These are **not training times**.
-[Raw timing results](results/inference/) include iteration/round SDs and a
-separate batch-size sweep; see [protocol](docs/PROTOCOL.md).
+**Swin implementation update.** Swin head matrices are 32×16, so NS now uses the
+16×16 Gram `Z.T @ Z` instead of the equivalent 32×32 `Z @ Z.T`. The original
+32×32 implementation had ≈104% overhead (23.81 → 48.51 ms/batch, measured in an
+earlier session). On the three CIFAR-100 Swin NS checkpoints both forms give the
+same accuracy and identical predictions
+([check](verification/swin_small_gram_equivalence.csv)); CIFAR-10 checkpoints were
+not re-evaluated. Set `NSWindowAttention.ns_small_gram = False` for the original.
+
+Batch-128 FP32 on one **RTX PRO 5000**, including a full training step (forward,
+loss, backward, AdamW):
+
+| Backbone | Mode | Standard | NS Attention | Increase |
+|---|---|---:|---:|---:|
+| ViT | Inference | 4.09 ms | 5.56 ms | ≈36% |
+| ViT | Training step | 13.25 ms | 18.00 ms | ≈36% |
+| Swin | Inference | 5.38 ms | 6.95 ms | ≈29% |
+| Swin | Training step | 18.39 ms | 25.01 ms | ≈36% |
+
+All use PyTorch 2.8.0, 32×32 inputs already on the GPU and no `torch.compile`;
+Standard/NS share the same weights to isolate operator cost. Data loading is
+excluded. [Raw timing results](results/inference/); see [protocol](docs/PROTOCOL.md).
+
+## ImageNet-1k
+
+Inserting NS into a ViT-B-scale JiT-B model gives 74.17% top-1 versus 73.25% for
+Standard at epoch 100 (+0.92 pp, **single seed**, intermediate checkpoint), with
++25.7% inference and +23.6% training-step time. Model, training
+script, settings and logs are in [imagenet/](imagenet/README.md).
 
 ## Reproduction
 
@@ -139,6 +164,12 @@ python analyze_swin_feature_eigenvalues.py
 python benchmark_ns_inference.py --batch-size 128 --warmup 50 --iterations 200 --rounds 3
 ```
 
+Inference and training-step speed with random weights needs only a CUDA GPU:
+
+```bash
+python benchmark_cifar_speed.py --out outputs/inference/cifar_speed.json
+```
+
 Pretrained checkpoints are **not included in this release** and may be provided
 separately later. No download links are currently available. See
 [checkpoint conventions](docs/CHECKPOINTS.md). New outputs go to `outputs/`;
@@ -150,6 +181,8 @@ retained paper results remain under `results/`.
 - `configs/`, `scripts/`: formal run inventory and reproducibility commands.
 - `analyze_*eigenvalues.py`, `spectral_protocol.py`: spectral analysis.
 - `benchmark_ns_inference.py`: controlled forward-only timing.
+- `benchmark_cifar_speed.py`: inference and training-step timing, no checkpoints needed.
+- `imagenet/`: ImageNet-1k JiT-B model, training and speed scripts.
 - `results/`: classification evidence, spectra and latency data.
 - `docs/`, `tests/`, `verification/`: protocols, sanity tests and equivalence checks.
 
@@ -172,5 +205,7 @@ Upstream: [aanna0701/SPT_LSA_ViT](https://github.com/aanna0701/SPT_LSA_ViT).
 ```
 
 Microsoft's Swin copyright/MIT notice, the Facebook sampler's CC-by-NC notice
-and other third-party credits are preserved. No repository-wide license is
-asserted; see [attribution and licensing](docs/UPSTREAM.md).
+and other third-party credits are preserved. The ImageNet model is adapted from
+[LTH14/JiT](https://github.com/LTH14/JiT) (MIT), its training script from
+[NVlabs/GCVit](https://github.com/NVlabs/GCVit) (non-commercial). No repository-wide
+license is asserted; see [attribution and licensing](docs/UPSTREAM.md).

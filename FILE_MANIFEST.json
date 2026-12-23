@@ -6,8 +6,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 7622,
-    "sha256": "420cc1db6eb84ac702690f768e536d97a9f7d00ea2b769943f529334fbbc9913"
+    "bytes": 9393,
+    "sha256": "b172da6e51f0898ef8a9bda59690212e6e46f3636a67fa43586e5904779924f3"
   },
   {
     "path": "analyze_feature_ns_eigenvalues.py",
@@ -18,6 +18,11 @@
     "path": "analyze_swin_feature_eigenvalues.py",
     "bytes": 11270,
     "sha256": "e20bbb9108d008aed9324bcc00910a4d1293b892c9e33703e17d892cdfd96659"
+  },
+  {
+    "path": "benchmark_cifar_speed.py",
+    "bytes": 4926,
+    "sha256": "821f1a1ce9b0357ca27bb18675a158f212b5a0058293dd01d4b27140079d0bb8"
   },
   {
     "path": "benchmark_ns_inference.py",
@@ -36,18 +41,93 @@
   },
   {
     "path": "docs/PROTOCOL.md",
-    "bytes": 4690,
-    "sha256": "f1c0ed4b4596b0a4f22e13e841dd9dd006a189b1d8f3b0e27e22e9317c20079d"
+    "bytes": 5697,
+    "sha256": "3b3e36c94d5dfc768e5314d376661fddf62184028ae5fb6ca6589dc0713fc847"
   },
   {
     "path": "docs/UPSTREAM.md",
-    "bytes": 1447,
-    "sha256": "7f718af4f66a0f5530c9717dda8fedd3c257625fcd27b3c5dcf6fe948d83bdcd"
+    "bytes": 2154,
+    "sha256": "7a76f71b90a2016070b5ba8a29d2cfc20098a4ad860e54cc740c01e923355d51"
   },
   {
     "path": "evaluate.py",
     "bytes": 3853,
     "sha256": "460fa830213f5c269bf4ca3f82863f454c47e23115fa0199507839116cc0d685"
+  },
+  {
+    "path": "imagenet/README.md",
+    "bytes": 3416,
+    "sha256": "c4107e8f4cca4a4a4793d145fef80bc5e8b574afa5829b01f48ba0b09180f4f8"
+  },
+  {
+    "path": "imagenet/benchmark_speed.py",
+    "bytes": 4157,
+    "sha256": "a556b38e952cdafaa8b794826379439bb0fbf9ef155e0584914b64d4b88a149d"
+  },
+  {
+    "path": "imagenet/jit_b.yml",
+    "bytes": 479,
+    "sha256": "3fca57619c22afd65c4730d0196c0839d2588ac1b27b08e3b038f917b740a08a"
+  },
+  {
+    "path": "imagenet/model_jit.py",
+    "bytes": 7973,
+    "sha256": "3983715ccda9e0df5430af6325b4ed2cfcd7be0f7b934381456bbbc6c24717b5"
+  },
+  {
+    "path": "imagenet/ns_attention.py",
+    "bytes": 1291,
+    "sha256": "d71bbfd08baed2473de0a0917aee94751b99ac79f2d6174b461a13912654cc95"
+  },
+  {
+    "path": "imagenet/scheduler/__init__.py",
+    "bytes": 291,
+    "sha256": "5a1a322727e3e92136608134e82d5e3269eaafbb66e66d7b606e6ce2e2fd9575"
+  },
+  {
+    "path": "imagenet/scheduler/cosine_lr.py",
+    "bytes": 4161,
+    "sha256": "54d58efe042814ce37eaf9ec7bb7604d942d15b7f1d4f4f74be9704b597830bc"
+  },
+  {
+    "path": "imagenet/scheduler/multistep_lr.py",
+    "bytes": 2098,
+    "sha256": "8def2e0891c8967ca1be014a864ae94b242d0989761b94165a764d5703e8f184"
+  },
+  {
+    "path": "imagenet/scheduler/plateau_lr.py",
+    "bytes": 3457,
+    "sha256": "18eaa6ffa6d37f211c27e03d0cb96edc3a243cbea76ab9b79a96937797ac0a6c"
+  },
+  {
+    "path": "imagenet/scheduler/poly_lr.py",
+    "bytes": 4003,
+    "sha256": "93e5c607adf341d098b5454fe96894a1c68a80057876ac0e1e76bd830d29d2d4"
+  },
+  {
+    "path": "imagenet/scheduler/scheduler.py",
+    "bytes": 5095,
+    "sha256": "b6499a8d8744d3b55ce654873ebbf27dea8c5dcea11a1f62d79150f3979946f7"
+  },
+  {
+    "path": "imagenet/scheduler/scheduler_factory.py",
+    "bytes": 3907,
+    "sha256": "bfc959626706fb07ebebf48443050007a2001463d46f2dd307ea99d2d0a2a10e"
+  },
+  {
+    "path": "imagenet/scheduler/step_lr.py",
+    "bytes": 1902,
+    "sha256": "d8bf2e03f9aae7fdb98cbd16012367690dc8917f6ae5c66013bf3d3c1357af28"
+  },
+  {
+    "path": "imagenet/scheduler/tanh_lr.py",
+    "bytes": 3936,
+    "sha256": "0291daff388a070a99a5c4a6d717a7fec89098597e8dadf2449c9c934f05ff4e"
+  },
+  {
+    "path": "imagenet/train.py",
+    "bytes": 42839,
+    "sha256": "fe6bf81fe2fc961357e7a8e5eb1c38664d7238e915947135730ba86549362f77"
   },
   {
     "path": "main.py",
@@ -81,8 +161,8 @@
   },
   {
     "path": "models/swin_ns.py",
-    "bytes": 2525,
-    "sha256": "c99111ddb8cb76c3c17698c7c9100f3281da116f2d81d8da0a91c27c66faab0a"
+    "bytes": 3186,
+    "sha256": "1e46b6db44924e61f8c2fd6901db8b9fc878b6c14eac976bc54b508959c3d75e"
   },
   {
     "path": "models/vit.py",
@@ -265,6 +345,21 @@
     "sha256": "cbf3ce8669d64aec83d7b312ca4a9e8ceff661b875346c6d312b117aa332949c"
   },
   {
+    "path": "results/imagenet/jit_b_ns.csv",
+    "bytes": 7390,
+    "sha256": "cf4f404ef8aefa67d51e4af55d4524a28c40e14b020f3117c38d79445796ccd4"
+  },
+  {
+    "path": "results/imagenet/jit_b_speed_rtxpro5000.json",
+    "bytes": 969,
+    "sha256": "d10b7fec403748edd7e7c7647f94e11f33eb59a0e26396679446cb2a7c7ed899"
+  },
+  {
+    "path": "results/imagenet/jit_b_standard.csv",
+    "bytes": 7192,
+    "sha256": "57035a4f2a3aba4c816753ce295590f7a59b39b071151a2b5d2fb7f0457f16a6"
+  },
+  {
     "path": "results/inference/batch_sweep_results.csv",
     "bytes": 2785,
     "sha256": "53dcbcdd20d53a95c9de03eb0ccc6087484c1c999dc4eda11d37621a5cd2d9bd"
@@ -275,6 +370,11 @@
     "sha256": "7074bca53d134f7c68bb1be33220cac1c11ac0acc43075076d7c92ab62190bd5"
   },
   {
+    "path": "results/inference/cifar_speed_rtxpro5000.json",
+    "bytes": 1831,
+    "sha256": "181f1115a526bcc9817292d3599ef5b1fea124bb71a183f492e2901b3cdf0b1b"
+  },
+  {
     "path": "results/inference/formal_results.csv",
     "bytes": 622,
     "sha256": "cb8dc3275d08f9348aa45b266deebf58d945e4d51d29fd50dbeb2313cc0f09ae"
@@ -283,6 +383,11 @@
     "path": "results/inference/formal_results.json",
     "bytes": 84495,
     "sha256": "4f395c1163e6b3c972d9f5455b4ad64a614209fa91fca814edd5c19370eb8e96"
+  },
+  {
+    "path": "results/inference/small_gram_rtx4060_results.csv",
+    "bytes": 883,
+    "sha256": "587b93ae28b139e17c98cd38464e38797d96428b3fd13ae423bbc6e1105b5df2"
   },
   {
     "path": "results/spectra/swin/README.md",
@@ -421,8 +526,18 @@
   },
   {
     "path": "tests/test_release.py",
-    "bytes": 2933,
-    "sha256": "14fbc83aa3693c750f50623779f5431402e307483755b8f52aa5ef323e87f144"
+    "bytes": 5837,
+    "sha256": "54422554d6f90469f39d43e9f4e388d93e50c9619d94b9d07f83baccdca49f3c"
+  },
+  {
+    "path": "third_party/GCVIT_LICENSE.txt",
+    "bytes": 4146,
+    "sha256": "36b4b9325fc0df2e54ae9e39a43437c296f199eae6a2bc784165bec22faa413f"
+  },
+  {
+    "path": "third_party/JIT_LICENSE.txt",
+    "bytes": 1067,
+    "sha256": "27658d5a15c520f7029fd1218696517e8d6b362c10d11c7e2a8e1977a0d7beb8"
   },
   {
     "path": "third_party/SWIN_LICENSE.txt",
@@ -501,12 +616,17 @@
   },
   {
     "path": "verification/release_checks.json",
-    "bytes": 3383,
-    "sha256": "7430519c7a38f583f9f104ae9ccef5407732c7f8451abd7d4f78c9539a816843"
+    "bytes": 4117,
+    "sha256": "d5395b17daad8f2ec8bb7653ff803af1b79050db0122256cd6f647d0560e2a7f"
   },
   {
     "path": "verification/source_equivalence.csv",
     "bytes": 2574,
     "sha256": "48e27fb7b664de02469e258efb8446db86c0363d7212ab21d80ee552fd0a7cfa"
+  },
+  {
+    "path": "verification/swin_small_gram_equivalence.csv",
+    "bytes": 413,
+    "sha256": "e85611e89d9ed69c8b793d718867416aa14067c2843a2032add8c15b345f82de"
   }
 ]

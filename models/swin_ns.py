@@ -1,25 +1,38 @@
 import torch
 from .swin import SwinTransformer, WindowAttention
 
-def _newton_schulz_step(x):
-    """Normalize, apply one NS step, and restore each matrix's norm."""
+def _newton_schulz_step(x, small_gram=False):
+    """Normalize, apply one NS step, and restore each matrix's norm.
+
+    small_gram: for tall matrices (rows > cols), use the identity
+    (X X^T)^k X = X (X^T X)^k and build the smaller [cols, cols] Gram.
+    Mathematically exact; only floating-point rounding differs.
+    """
     original_norm = x.norm(dim=(-2, -1), keepdim=True)
     x = x / original_norm.clamp_min(1e-06)
     a = 3.4445
     b = -4.775
     c = 2.0315
-    A = x @ x.mT
-    BB = b * A + c * A @ A
-    x = a * x + BB @ x
+    if small_gram and x.shape[-2] > x.shape[-1]:
+        G = x.mT @ x
+        x = a * x + x @ (b * G + c * G @ G)
+    else:
+        A = x @ x.mT
+        BB = b * A + c * A @ A
+        x = a * x + BB @ x
     return x / x.norm(dim=(-2, -1), keepdim=True).clamp_min(1e-06) * original_norm
 
-def feature_axis_ns(x):
+def feature_axis_ns(x, small_gram=False):
     """Apply NS independently to [head_dim, tokens] in every window/head."""
     x = x.transpose(-2, -1)
-    x = _newton_schulz_step(x)
+    x = _newton_schulz_step(x, small_gram=small_gram)
     return x.transpose(-2, -1)
 
 class NSWindowAttention(WindowAttention):
+    # Each window/head matrix is [head_dim, tokens] = [32, 16], so NS uses the
+    # 16x16 Gram X^T X instead of the 32x32 X X^T. Set False to reproduce the
+    # original 32x32 computation bit for bit.
+    ns_small_gram = True
 
     def forward(self, x, mask=None):
         """Match baseline WindowAttention, adding Feature NS before head merging."""
@@ -47,7 +60,7 @@ class NSWindowAttention(WindowAttention):
             attn = self.softmax(attn)
         attn = self.attn_drop(attn)
         x = attn @ v
-        x = feature_axis_ns(x)
+        x = feature_axis_ns(x, small_gram=self.ns_small_gram)
         x = x.transpose(1, 2).reshape(B_, N, C)
         x = self.proj(x)
         x = self.proj_drop(x)
